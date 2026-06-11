@@ -33,3 +33,20 @@ let getJohnOrders = () => {
 };
 
 // Start coding here
+
+// Function for display JohnProfile
+const displayJohnProfile = (data) => {
+  console.log(data);
+};
+
+// Function for display JohnOrders
+const displayJohnOrders = (data) => {
+  console.log(data);
+};
+
+// This is Chaining Promises
+getJohnProfile()
+  .then(displayJohnProfile)
+  .then(getJohnOrders)
+  .then(displayJohnOrders)
+

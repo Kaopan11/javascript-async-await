@@ -14,3 +14,9 @@ let getJohnProfile = () => {
   });
 };
 // Start coding here
+// return Function getJohnProfile by Normal Promise Property
+const onSuccess = (data) => {
+  console.log(data);
+};
+
+getJohnProfile().then(onSuccess);

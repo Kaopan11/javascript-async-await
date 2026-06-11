@@ -3,7 +3,7 @@ let getJohnProfile = () => {
   return new Promise(function (resolve) {
     setTimeout(
       () =>
-        resolve({
+          resolve({
           name: "John",
           age: 20,
           hobbies: ["Coding", "Football"],
@@ -13,3 +13,9 @@ let getJohnProfile = () => {
   });
 };
 // Start coding here
+// Create Function Async / await
+const printJohnProfile = async() => {
+  const data = await getJohnProfile();
+  console.log(data);
+};
+printJohnProfile();

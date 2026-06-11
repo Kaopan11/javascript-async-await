@@ -13,3 +13,11 @@ let getJohnProfile = () => {
 };
 
 // Start coding here
+
+// Create Callback Function
+// return Function getJohnProfile by Normal Promise Property
+const onFailure = (error) => {
+  console.log(error);
+};
+
+getJohnProfile().catch(onFailure);
