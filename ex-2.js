@@ -13,3 +13,11 @@ let getJohnProfile = () => {
 };
 
 // Start coding here
+
+function displayJohn(data) {
+  console.log(data);
+}
+function displayError(error){
+  console.log(error);
+}
+getJohnProfile().then(displayJohn).catch(displayError);
