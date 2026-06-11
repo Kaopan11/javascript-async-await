@@ -33,3 +33,6 @@ let getJohnOrders = () => {
 };
 
 // Start coding here
+
+getJohnProfile().
+then(getJohnOrders)
